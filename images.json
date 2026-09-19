@@ -140,6 +140,17 @@
       ]
     },
     {
+      "name": "myself",
+      "type": "directory",
+      "children": [
+        {
+          "name": "BG.jpg",
+          "type": "file",
+          "url": "/images/myself/BG.jpg"
+        }
+      ]
+    },
+    {
       "name": "perfect-way-for-umami",
       "type": "directory",
       "children": [

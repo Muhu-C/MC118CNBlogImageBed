@@ -21,13 +21,7 @@
     {
       "name": "2026-yearly",
       "type": "directory",
-      "children": [
-        {
-          "name": "0.png",
-          "type": "file",
-          "url": "/images/2026-yearly/0.png"
-        }
-      ]
+      "children": []
     },
     {
       "name": "about-netlify",
